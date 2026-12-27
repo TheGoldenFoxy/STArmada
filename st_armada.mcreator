@@ -1,0 +1,50 @@
+{
+  "mod_elements": [],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/starmada/mixin/ItemInHandRendererMixin.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/starmada/mixin/LevelRendererMixin.java",
+      "src/main/java/net/mcreator/starmada/mixin/ItemInHandLayerMixin.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/starmada/mixin/PlayerAnimationMixin.java",
+      "src/main/java/net/mcreator/starmada/network/PlayPlayerAnimationMessage.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/starmada/mixin/LivingEntityRendererMixin.java",
+      "src/main/java/net/mcreator/starmada/StArmadaModPlayerAnimationAPI.java",
+      "src/main/java/net/mcreator/starmada/mixin/EntityRenderDispatcherMixin.java",
+      "src/main/java/net/mcreator/starmada/mixin/PlayerAnimationRendererMixin.java",
+      "src/main/java/net/mcreator/starmada/mixin/CameraAccessor.java",
+      "src/main/java/net/mcreator/starmada/client/RenderUtils.java",
+      "src/main/java/net/mcreator/starmada/client/ClientHelper.java",
+      "src/main/java/net/mcreator/starmada/StArmadaMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "st_armada",
+    "modName": "ST: Armada",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.starmada"
+  },
+  "mcreatorVersion": 202600114619
+}
