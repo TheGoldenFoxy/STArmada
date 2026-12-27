@@ -12,6 +12,24 @@
           "src/main/java/net/mcreator/starmada/item/CameraCoreItem.java"
         ]
       }
+    },
+    {
+      "name": "CoreItemTooltipDisplay",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "core_item_tooltip_display",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/starmada/procedures/CoreItemTooltipDisplayProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
