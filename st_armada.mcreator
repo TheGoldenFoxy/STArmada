@@ -30,6 +30,42 @@
           "src/main/java/net/mcreator/starmada/procedures/CoreItemTooltipDisplayProcedure.java"
         ]
       }
+    },
+    {
+      "name": "SkibidiArmada",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "skibidi_armada",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "SpeakerCore",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "speaker_core",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/starmada/item/SpeakerCoreItem.java",
+          "src/main/resources/assets/st_armada/models/item/speaker_core.json"
+        ]
+      }
+    },
+    {
+      "name": "TVCore",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "tv_core",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/starmada/item/TVCoreItem.java",
+          "src/main/resources/assets/st_armada/models/item/tv_core.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -38,7 +74,10 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "item.st_armada.camera_core": "Camera Core"
+      "item.st_armada.camera_core": "Camera Core",
+      "item_group.st_armada.skibidi_armada": "Skibidi Armada",
+      "item.st_armada.speaker_core": "Speaker Core",
+      "item.st_armada.tv_core": "TV Core"
     }
   },
   "metadata": {

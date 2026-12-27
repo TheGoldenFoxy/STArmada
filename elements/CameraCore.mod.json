@@ -13,7 +13,7 @@
     "rarity": "COMMON",
     "creativeTabs": [
       {
-        "value": "OP_BLOCKS"
+        "value": "CUSTOM:SkibidiArmada"
       }
     ],
     "stackSize": 1,
