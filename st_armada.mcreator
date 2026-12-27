@@ -1,17 +1,35 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "CameraCore",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "camera_core",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/st_armada/models/item/camera_core.json",
+          "src/main/java/net/mcreator/starmada/item/CameraCoreItem.java"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "item.st_armada.camera_core": "Camera Core"
+    }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/starmada/init/StArmadaModItems.java",
       "src/main/java/net/mcreator/starmada/mixin/ItemInHandRendererMixin.java",
       "src/main/resources/META-INF/accesstransformer.cfg",
       "src/main/java/net/mcreator/starmada/mixin/LevelRendererMixin.java",
+      "src/main/java/net/mcreator/starmada/init/StArmadaModTabs.java",
       "src/main/java/net/mcreator/starmada/mixin/ItemInHandLayerMixin.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/starmada/mixin/PlayerAnimationMixin.java",
