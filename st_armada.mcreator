@@ -98,6 +98,30 @@
           "src/main/java/net/mcreator/starmada/procedures/MIKUMIKURightclickedProcedure.java"
         ]
       }
+    },
+    {
+      "name": "RaycastQuery",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "raycast_query",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/starmada/RaycastQuery.java"
+        ]
+      }
+    },
+    {
+      "name": "RaycastResult",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "raycast_result",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/starmada/RaycastResult.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],

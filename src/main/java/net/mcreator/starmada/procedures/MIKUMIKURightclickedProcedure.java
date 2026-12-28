@@ -1,9 +1,14 @@
+
 package net.mcreator.starmada.procedures;
 
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.phys.EntityHitResult;
+import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.projectile.ProjectileUtil;
 
 public class MIKUMIKURightclickedProcedure {
 
@@ -15,13 +20,40 @@ public class MIKUMIKURightclickedProcedure {
         Vec3 direction = entity.getViewVector(1f);
         Vec3 end = start.add(direction.scale(50));
 
-        Vec3 hit = entity.level().clip(new ClipContext(
+        HitResult blockHit = entity.level().clip(new ClipContext(
             start,
             end,
             ClipContext.Block.OUTLINE,
             ClipContext.Fluid.NONE,
             entity
-        )).getLocation();
+        ));
+
+        double blockDistance = start.distanceTo(blockHit.getLocation());
+
+        AABB searchBox = entity.getBoundingBox()
+            .expandTowards(direction.scale(50))
+            .inflate(1.0);
+
+        EntityHitResult entityHit = ProjectileUtil.getEntityHitResult(
+            entity,
+            start,
+            end,
+            searchBox,
+            target -> target.isAlive() && target != entity,
+            2500.0
+        );
+
+        Vec3 hit = blockHit.getLocation();
+
+        if (entityHit != null) {
+            double entityDistance = start.distanceTo(entityHit.getLocation());
+
+            if (entityDistance < blockDistance) {
+                hit = entityHit.getLocation();
+
+                Entity hitEntity = entityHit.getEntity();
+            }
+        }
 
         double distance = start.distanceTo(hit);
 
