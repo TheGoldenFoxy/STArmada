@@ -30,7 +30,7 @@ public class StArmadaModTabs {
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.COMBAT) {
-			tabData.accept(StArmadaModItems.TATATAT_HELMET.get());
+			tabData.accept(StArmadaModItems.MIKUMIKU.get());
 		}
 	}
 }

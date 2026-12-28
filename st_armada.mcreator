@@ -68,24 +68,24 @@
       }
     },
     {
-      "name": "Tatatat",
-      "type": "armor",
+      "name": "MIKUMIKU",
+      "type": "item",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "tatatat",
+      "registry_name": "mikumiku",
       "metadata": {
         "files": [
-          "src/main/resources/assets/st_armada/models/item/tatatat_helmet.json",
-          "src/main/java/net/mcreator/starmada/item/TatatatItem.java"
+          "src/main/java/net/mcreator/starmada/item/MIKUMIKUItem.java",
+          "src/main/resources/assets/st_armada/models/item/mikumiku.json"
         ]
       }
     },
     {
-      "name": "Test",
+      "name": "MIKUMIKURightclicked",
       "type": "procedure",
       "compiles": true,
-      "locked_code": false,
-      "registry_name": "test",
+      "locked_code": true,
+      "registry_name": "mikumiku_rightclicked",
       "metadata": {
         "dependencies": [
           {
@@ -93,19 +93,16 @@
             "type": "entity"
           }
         ],
+        "return_type": "vector",
         "files": [
-          "src/main/java/net/mcreator/starmada/procedures/TestProcedure.java"
+          "src/main/java/net/mcreator/starmada/procedures/MIKUMIKURightclickedProcedure.java"
         ]
       }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {
-    "ITEMS:minecraft:head_armor": [
-      "~CUSTOM:Tatatat.helmet"
-    ]
-  },
+  "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
     "en_us": {
@@ -113,7 +110,7 @@
       "item_group.st_armada.skibidi_armada": "Skibidi Armada",
       "item.st_armada.speaker_core": "Speaker Core",
       "item.st_armada.tv_core": "TV Core",
-      "item.st_armada.tatatat_helmet": "Tatatat"
+      "item.st_armada.mikumiku": "MIKUMIKU"
     }
   },
   "metadata": {
