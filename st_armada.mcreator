@@ -66,18 +66,54 @@
           "src/main/resources/assets/st_armada/models/item/tv_core.json"
         ]
       }
+    },
+    {
+      "name": "Tatatat",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tatatat",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/st_armada/models/item/tatatat_helmet.json",
+          "src/main/java/net/mcreator/starmada/item/TatatatItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Test",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/starmada/procedures/TestProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {},
+  "tag_elements": {
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:Tatatat.helmet"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
     "en_us": {
       "item.st_armada.camera_core": "Camera Core",
       "item_group.st_armada.skibidi_armada": "Skibidi Armada",
       "item.st_armada.speaker_core": "Speaker Core",
-      "item.st_armada.tv_core": "TV Core"
+      "item.st_armada.tv_core": "TV Core",
+      "item.st_armada.tatatat_helmet": "Tatatat"
     }
   },
   "metadata": {
