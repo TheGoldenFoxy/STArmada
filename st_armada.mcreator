@@ -122,6 +122,19 @@
           "src/main/java/net/mcreator/starmada/RaycastResult.java"
         ]
       }
+    },
+    {
+      "name": "CallOfTheVoid",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "call_of_the_void",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/starmada/potion/CallOfTheVoidMobEffect.java"
+        ]
+      },
+      "path": "~/VoidShit"
     }
   ],
   "variable_elements": [],
@@ -134,11 +147,13 @@
       "item_group.st_armada.skibidi_armada": "Skibidi Armada",
       "item.st_armada.speaker_core": "Speaker Core",
       "item.st_armada.tv_core": "TV Core",
-      "item.st_armada.mikumiku": "MIKUMIKU"
+      "item.st_armada.mikumiku": "MIKUMIKU",
+      "effect.st_armada.call_of_the_void": "Call Of The Void"
     }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/starmada/init/StArmadaModMobEffects.java",
       "src/main/java/net/mcreator/starmada/init/StArmadaModItems.java",
       "src/main/java/net/mcreator/starmada/mixin/ItemInHandRendererMixin.java",
       "src/main/resources/META-INF/accesstransformer.cfg",
@@ -161,7 +176,12 @@
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "VoidShit",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "st_armada",

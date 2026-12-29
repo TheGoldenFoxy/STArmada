@@ -26,6 +26,7 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.registries.BuiltInRegistries;
 
 import net.mcreator.starmada.init.StArmadaModTabs;
+import net.mcreator.starmada.init.StArmadaModMobEffects;
 import net.mcreator.starmada.init.StArmadaModItems;
 
 import java.util.concurrent.ConcurrentLinkedQueue;
@@ -50,6 +51,7 @@ public class StArmadaMod {
 		modEventBus.addListener(this::registerNetworking);
 		StArmadaModItems.REGISTRY.register(modEventBus);
 		StArmadaModTabs.REGISTRY.register(modEventBus);
+		StArmadaModMobEffects.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}
